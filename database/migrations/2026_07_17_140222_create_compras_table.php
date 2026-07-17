@@ -1,0 +1,54 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('compras', function (Blueprint $table) {
+            $table->id();
+            $table->date('fecha');
+            $table->integer('valor');
+
+            $table->unsignedBigInteger('asesor_id')->nullable();
+
+            $table->foreign('asesor_id')
+                ->references('id')
+                ->on('asesors')
+                ->onDelete('set null')
+                ->onUpdate('set null');
+
+            $table->unsignedBigInteger('cliente_id')->nullable();
+
+            $table->foreign('cliente_id')
+                ->references('id')
+                ->on('clientes')
+                ->onDelete('set null')
+                ->onUpdate('set null');
+
+            $table->unsignedBigInteger('automovil_id')->nullable();
+
+            $table->foreign('automovil_id')
+                ->references('id')
+                ->on('automovils')
+                ->onDelete('set null')
+                ->onUpdate('set null');
+
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('compras');
+    }
+};
