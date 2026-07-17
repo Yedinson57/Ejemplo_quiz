@@ -3,6 +3,9 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ClienteController;
 use App\Http\Controllers\ConcesionarioController;
+use App\Http\Controllers\AsesorController;
+use App\Http\Controllers\AutomovilController;
+use App\Http\Controllers\CompraController;
 
 /*
 |--------------------------------------------------------------------------
@@ -25,3 +28,9 @@ Route::post('concesionario/admin',[ConcesionarioController::class,'admin'])->nam
 
 Route::get('asesores/create',[AsesoresController::class,'create'])->name('asesores.create');
 Route::post('asesores/admin',[AsesoresController::class,'admin'])->name('asesores.admin');
+
+Route::get('automovil/create',[AutomovilController::class,'create'])->name('automovil.create');
+Route::post('automovil/admin',[AutomovilController::class,'admin'])->name('automovil.admin');
+
+Route::get('compra/create',[CompraController::class,'create'])->name('compra.create');
+Route::post('compra/admin',[CompraController::class,'admin'])->name('compra.admin');
