@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('asesors', function (Blueprint $table) {
             $table->id();
-            $table->String('mnombre');
+            $table->String('nombre');
             $table->String('email');
             $table->integer('celular');
 

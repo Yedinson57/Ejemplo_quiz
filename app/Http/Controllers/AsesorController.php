@@ -4,12 +4,15 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Asesor;
+use App\Models\Concesionario;
 
 class AsesorController extends Controller
 {
     public function create(){
 
-        return view('asesor.create');
+        $concesionarios = Concesionario::all();
+
+        return view('asesor.create',compact('concesionarios'));
 
     }
 
@@ -35,9 +38,11 @@ class AsesorController extends Controller
         
     }
 
-    public function edit(Cliente $asesors){
+    public function edit(Asesor $asesors){
 
-        return view('asesor.edit', compact('asesors'));
+        $concesionarios = Concesionario::all();
+
+        return view('asesor.edit', compact('asesors','concesionarios'));
     }
 
     public function update(Request $request, Asesor $asesors){

@@ -18,4 +18,11 @@ class Asesor extends Model
     public function compras(){
         return $this->hasMany('App\Models\Compra');
     }
+
+    protected $fillable = [
+        'nombre',
+        'email',
+        'celular',
+        'concesionario_id',
+    ];
 }

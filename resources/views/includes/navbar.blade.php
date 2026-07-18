@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-lg navbar-dark shadow" style="background-color: #39A900 !important;">
+<nav class="navbar navbar-expand-lg navbar-dark shadow" style="background-color: #006ba9 !important;">
     <div class="container-fluid">
       
       <a class="navbar-brand d-flex align-items-center text-white fw-bold" href="/">
@@ -16,22 +16,19 @@
             <a class="nav-link text-white px-2 active fw-semibold" aria-current="page" href="/">Inicio</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link text-white px-2" href="/area/create">Area</a>
+            <a class="nav-link text-white px-2" href="/cliente/create">Cliente</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link text-white px-2" href="/trainingcenter/create">Centro</a>
+            <a class="nav-link text-white px-2" href="/concesionario/create">Concesionario</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link text-white px-2" href="/computer/create">Equipos</a>
+            <a class="nav-link text-white px-2" href="/asesor/create">Asesor</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link text-white px-2" href="/course/create">Cursos</a>
+            <a class="nav-link text-white px-2" href="/automovil/create">Automovil</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link text-white px-2" href="/teacher/create">Instructores</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link text-white px-2 me-2" href="/apprentice/create">Aprendices</a>
+            <a class="nav-link text-white px-2" href="/compra/create">Compra</a>
           </li>
           
           <li class="nav-item dropdown">
@@ -39,15 +36,13 @@
               Ver Listas
             </a>
             <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 mt-2">
-              <li><a class="dropdown-item py-2" href="/area/list">📁 Lista Areas</a></li>
-              <li><a class="dropdown-item py-2" href="/trainingcenter/list">🏢 Lista Centros</a></li>
-              <li><a class="dropdown-item py-2" href="/computer/list">💻 Lista Equipos</a></li>
-              <li><a class="dropdown-item py-2" href="/course/list">📚 Lista Cursos</a></li>
-              <li><a class="dropdown-item py-2" href="/teacher/list">👨‍🏫 Lista Instructores</a></li>
-              <li><a class="dropdown-item py-2" href="/apprentice/list">👨‍🎓 Lista Aprendices</a></li>
+              <li><a class="dropdown-item py-2" href="/cliente/list">👨 Lista clientes</a></li>
+              <li><a class="dropdown-item py-2" href="/concesionario/list">🏢 Lista Concesionarios</a></li>
+              <li><a class="dropdown-item py-2" href="/asesor/list">👥 Lista Asesores</a></li>
+              <li><a class="dropdown-item py-2" href="/automovil/list">🚘 Lista Automoviles</a></li>
+              <li><a class="dropdown-item py-2" href="/compra/list">🛒 Lista Compras</a></li>
             </ul>
           </li>
-
         </ul>
       </div>
     </div>

@@ -18,4 +18,11 @@ class Automovil extends Model
     public function compra(){
         return $this->hasOne('App\Models\Compra');
     }
+
+    protected $fillable = [
+        'marca',
+        'modelo',
+        'cilindraje',
+        'concesionario_id',
+    ];
 }

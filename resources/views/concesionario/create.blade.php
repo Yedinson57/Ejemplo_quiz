@@ -9,7 +9,7 @@
                 
                 <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
                     
-                    <div class="card-header text-white text-center py-4" style="background-color: #39A900; border-bottom: none;">
+                    <div class="card-header text-white text-center py-4" style="background-color: #006ba9; border-bottom: none;">
                         <h4 class="mb-0 fw-bold">Registrar Nuevo Concesionario</h4>
                         <p class="mb-0 mt-1 small opacity-75">Complete los datos solicitados a continuación</p>
                     </div>
@@ -25,7 +25,7 @@
                                     name="nombre" 
                                     placeholder="Nombre del concesionario" 
                                     required>
-                                <label for="name" class="text-secondary">Nombre del concesionario</label>
+                                <label for="nombre" class="text-secondary">Nombre del concesionario</label>
                             </div>
 
                             <div class="form-floating mb-3">
@@ -35,7 +35,7 @@
                                     name="ubicacion" 
                                     placeholder="Ubicacion del concesionario" 
                                     required>
-                                <label for="name" class="text-secondary">Ubicacion del concesionario</label>
+                                <label for="ubicacion" class="text-secondary">Ubicacion del concesionario</label>
                             </div>
 
                             <div class="form-floating mb-3">
@@ -45,7 +45,7 @@
                                     name="ciudad" 
                                     placeholder="Ciudad" 
                                     required>
-                                <label for="name" class="text-secondary">Ciudad del concesionario</label>
+                                <label for="ciudad" class="text-secondary">Ciudad del concesionario</label>
                             </div>
 
                             <div class="d-flex justify-content-between align-items-center mt-4">

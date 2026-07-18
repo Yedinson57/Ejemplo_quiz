@@ -23,4 +23,12 @@ class Compra extends Model
     public function asesor(){
         return $this->belongsTo('App\Models\Asesor');
     }
+
+    protected $fillable = [
+        'fecha',
+        'valor',
+        'asesor_id',
+        'cliente_id',
+        'automovil_id',        
+    ];
 }
